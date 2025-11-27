@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resoment Designs & Solutions | Vaastu-led Interior Design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resoment Designs & Solutions – Vaastu-inspired interior design, custom furniture and vibrant spaces on a modern dark theme." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050609;
+      --bg-alt: #10111b;
+      --accent: #ff6b35;      /* bright orange */
+      --accent2: #ffb400;     /* yellow */
+      --accent3: #00e5ff;     /* electric teal */
+      --accent4: #ff4081;     /* neon pink */
+      --accent-soft: rgba(255, 107, 53, 0.18);
+      --text: #f9f7ff;
+      --muted: #a0a3c2;
+      --border: #2c2f46;
+      --card: #141522;
+      --green: #00e676;
+      --shadow-soft: 0 24px 50px rgba(0,0,0,0.75);
+      --radius-lg: 20px;
+      --radius-xl: 26px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top left, #25263a 0, #050609 40%, #000000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    img, video {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 94vw);
+      margin: 0 auto;
+    }
+
+    /* HOVER POP EFFECT */
+    .hover-pop {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .hover-pop:hover {
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 26px 60px rgba(0,0,0,0.95);
+      border-color: rgba(255, 64, 129, 0.8);
+      background: radial-gradient(circle at top left, rgba(255,64,129,0.08), rgba(0,229,255,0.08));
+    }
+
+    /* HEADER / NAV */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(5, 6, 12, 0.96),
+        rgba(5, 6, 12, 0.8),
+        transparent
+      );
+      border-bottom: 1px solid rgba(44, 47, 70, 0.9);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-symbol {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: conic-gradient(from 120deg, #ff6b35, #ffb400, #00e5ff, #ff4081, #ff6b35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #050609;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.8);
+    }
+
+    .brand-text-main {
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-text-sub {
+      font-size: 0.7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      transition: background 0.2s ease, color 0.2s ease, transform 0.1s ease;
+      font-weight: 500;
+      color: #e1e3ff;
+    }
+
+    .nav-links a:hover {
+      background: linear-gradient(90deg, rgba(255,180,0,0.16), rgba(0,229,255,0.16));
+      color: #ff80ab;
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #ff6b35, #ff4081);
+      color: #050609;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 14px 30px rgba(255, 64, 129, 0.7);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.15s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(255, 64, 129, 0.85);
+      background: linear-gradient(135deg, #ff4081, #ffb400);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 40px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffb400, #ff4081);
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.4rem, 4.1vw, 3.4rem);
+      margin-bottom: 14px;
+      line-height: 1.12;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-highlight {
+      background: linear-gradient(120deg, #ff6b35, #ffb400, #00e5ff, #ff4081);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      max-width: 540px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px dashed rgba(0,229,255,0.4);
+      background: radial-gradient(circle at top left, rgba(255,107,53,0.22), rgba(0,229,255,0.12));
+      color: #fdfbff;
+    }
+
+    .tag.icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .btn-primary {
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: linear-gradient(135deg, #00e5ff, #ff6b35);
+      color: #050609;
+      font-size: 0.9rem;
+      cursor: pointer;
+      font-weight: 500;
+      box-shadow: 0 16px 32px rgba(0,229,255,0.55);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: linear-gradient(135deg, #ff6b35, #00e5ff);
+      box-shadow: 0 20px 42px rgba(0,229,255,0.75);
+    }
+
+    .btn-ghost {
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 64, 129, 0.8);
+      background: rgba(10,10,20,0.9);
+      color: #ff80ab;
+      font-size: 0.9rem;
+      cursor: pointer;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-ghost span {
+      font-size: 1.1rem;
+    }
+
+    .hero-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top left, #1c1d30, #141522 55%, #050609 100%);
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(0,229,255,0.2);
+    }
+
+    .hero-card.hover-pop:hover {
+      border-color: rgba(255, 180, 0, 0.9);
+    }
+
+    .hero-card-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .hero-room {
+      border-radius: 18px;
+      border: 1px solid rgba(0,229,255,0.5);
+      padding: 14px;
+      background: linear-gradient(140deg, rgba(255,107,53,0.35), rgba(255,64,129,0.28), rgba(0,229,255,0.25));
+      margin-bottom: 16px;
+      color: #fff7ff;
+    }
+
+    .hero-room-main {
+      height: 150px;
+      border-radius: 14px;
+      border: 1px dashed rgba(255,255,255,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero-room-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .hero-mini-badges {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.7rem;
+    }
+
+    .mini-badge {
+      flex: 1;
+      background: rgba(10,11,20,0.95);
+      border-radius: 14px;
+      border: 1px solid rgba(44,47,70,0.9);
+      padding: 10px;
+      color: #e1e3ff;
+    }
+
+    .mini-badge strong {
+      display: block;
+      font-size: 0.75rem;
+    }
+
+    .mini-badge span {
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+
+    .hero-orbit {
+      position: absolute;
+      inset: -20px;
+      border-radius: 32px;
+      border: 1px dashed rgba(255, 180, 0, 0.4);
+      pointer-events: none;
+    }
+
+    /* SECTION BASE */
+    section {
+      padding: 40px 0;
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.7rem;
+      margin-bottom: 4px;
+    }
+
+    .section-tagline {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .section-chip {
+      font-size: 0.7rem;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px dashed var(--border);
+      background: linear-gradient(90deg, rgba(255,180,0,0.18), rgba(0,229,255,0.18));
+      color: #fdfbff;
+    }
+
+    /* VAASTU PRINCIPLES / TIPS */
+    #vaastu {
+      background: radial-gradient(circle at top left, #22223b, #121320 60%, #050609 100%);
+      border-radius: 28px;
+      margin: 10px auto 40px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(0,229,255,0.35);
+    }
+
+    .vaastu-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1.2fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .vaastu-pill {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .vaastu-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .vaastu-body {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .vaastu-keywords {
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .tip-card {
+      background: #141522;
+      border-radius: 18px;
+      border: 1px solid rgba(44,47,70,0.9);
+      padding: 12px;
+      font-size: 0.82rem;
+      position: relative;
+      color: #f9f7ff;
+    }
+
+    .tip-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top left, #ffb400, #ff4081);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: #050609;
+      margin-bottom: 6px;
+    }
+
+    .tip-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+      font-size: 0.85rem;
+    }
+
+    .tip-tagline {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      padding: 16px 16px 18px;
+      border: 1px solid rgba(44,47,70,0.9);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.85);
+      color: #f9f7ff;
+    }
+
+    .card.hover-pop:hover {
+      border-color: rgba(255, 180, 0, 0.9);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .card-chip {
+      font-size: 0.7rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, rgba(255,180,0,0.25), rgba(255,64,129,0.3));
+      color: #050609;
+    }
+
+    .card-body {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .card-list {
+      list-style: none;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-left: 14px;
+    }
+
+    .card-list li::before {
+      content: "• ";
+      color: var(--accent3);
+    }
+
+    /* HOW WE WORK */
+    .process-wrapper {
+      display: grid;
+      grid-template-columns: minmax(0, 3.2fr) minmax(0, 2.5fr);
+      gap: 24px;
+      align-items: flex-start;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, #ffb400, #00e5ff, #ff4081);
+      opacity: 0.85;
+    }
+
+    .step {
+      position: relative;
+      margin-bottom: 12px;
+      padding: 10px 12px 12px 32px;
+      border-radius: 16px;
+      background: #141522;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: #f9f7ff;
+    }
+
+    .step.hover-pop:hover {
+      border-color: rgba(0, 229, 255, 0.9);
+    }
+
+    .step-number-badge {
+      position: absolute;
+      left: -1px;
+      top: 10px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top left, #ff6b35, #ffb400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #050609;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.8);
+    }
+
+    .step-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .rating-badge {
+      font-size: 0.8rem;
+      padding: 8px 12px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, rgba(0,230,118,0.25), rgba(255,235,59,0.2));
+      border: 1px solid rgba(0,230,118,0.8);
+      margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #f9f7ff;
+    }
+
+    .rating-badge span {
+      font-size: 0.9rem;
+    }
+
+    .testimonial-quote {
+      font-style: italic;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .testimonial-author {
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .testimonial-meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.8rem;
+      margin-top: 12px;
+    }
+
+    .stat-pill {
+      padding: 10px 12px;
+      border-radius: 18px;
+      background: #141522;
+      border: 1px solid var(--border);
+      min-width: 120px;
+      color: #f9f7ff;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 2px;
+    }
+
+    .small-note {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* PORTFOLIO */
+    .portfolio-upload {
+      margin-bottom: 14px;
+      font-size: 0.8rem;
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: radial-gradient(circle at top left, rgba(0,229,255,0.14), rgba(255,180,0,0.1));
+      border: 1px dashed rgba(0,229,255,0.7);
+      color: #f9f7ff;
+    }
+
+    .portfolio-upload label {
+      font-weight: 500;
+    }
+
+    .portfolio-upload input {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: #f9f7ff;
+    }
+
+    .portfolio-upload input::file-selector-button {
+      background: rgba(10,10,20,0.9);
+      border-radius: 999px;
+      border: 1px solid rgba(0,229,255,0.8);
+      padding: 4px 10px;
+      color: #f9f7ff;
+      cursor: pointer;
+    }
+
+    .portfolio-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      font-size: 0.78rem;
+    }
+
+    .filter-pill {
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: rgba(10,11,20,0.9);
+      color: #d0d4ff;
+      cursor: default;
+    }
+
+    .filter-pill.active {
+      border-color: var(--accent4);
+      background: linear-gradient(90deg, rgba(255,180,0,0.25), rgba(255,64,129,0.3));
+      color: #050609;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .portfolio-card {
+      background: #141522;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.85);
+      border: 1px solid rgba(44,47,70,0.9);
+      display: flex;
+      flex-direction: column;
+      color: #f9f7ff;
+    }
+
+    .portfolio-card.hover-pop:hover {
+      border-color: rgba(0,229,255,0.9);
+    }
+
+    .portfolio-image {
+      height: 150px;
+      background: linear-gradient(135deg, #ffb74d, #ff4081, #00e5ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: #050609;
+      text-align: center;
+      padding: 0 18px;
+      font-weight: 500;
+    }
+
+    .portfolio-content {
+      padding: 12px 14px 14px;
+      font-size: 0.8rem;
+    }
+
+    .portfolio-content h4 {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .portfolio-meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    #portfolio-upload-preview {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .preview-item {
+      background: #141522;
+      border-radius: 14px;
+      padding: 6px;
+      border: 1px solid rgba(44,47,70,0.9);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.7);
+      font-size: 0.75rem;
+      color: #f9f7ff;
+    }
+
+    .preview-item video {
+      max-height: 150px;
+    }
+
+    /* PRICING */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .pricing-card {
+      background: #141522;
+      border-radius: var(--radius-lg);
+      padding: 16px 16px 18px;
+      border: 1px solid rgba(44,47,70,0.9);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.9);
+      position: relative;
+      color: #f9f7ff;
+    }
+
+    .pricing-card.hover-pop:hover {
+      border-color: rgba(255, 64, 129, 0.9);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      font-size: 0.65rem;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(120deg, #ffb400, #ff4081);
+      color: #050609;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .pricing-title {
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .pricing-price {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--accent3);
+    }
+
+    .pricing-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .pricing-list {
+      font-size: 0.8rem;
+      list-style: none;
+      padding-left: 14px;
+      margin-bottom: 10px;
+    }
+
+    .pricing-list li::before {
+      content: "✓ ";
+      color: var(--green);
+    }
+
+    /* BOOKING & CONTACT */
+    #booking {
+      background: radial-gradient(circle at top left, #1d1f35, #10111b 60%, #050609 100%);
+      border-radius: 28px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      margin-top: 20px;
+      border: 1px solid rgba(0,229,255,0.28);
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    label {
+      font-size: 0.8rem;
+      margin-bottom: 4px;
+      display: block;
+      color: #d4d6ff;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      background: rgba(9,10,20,0.95);
+      color: #f9f7ff;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #6d7090;
+    }
+
+    select {
+      color: #f9f7ff;
+    }
+
+    textarea {
+      min-height: 70px;
+      resize: vertical;
+    }
+
+    .file-input-wrapper {
+      font-size: 0.8rem;
+      padding: 8px 10px;
+      border-radius: 14px;
+      background: radial-gradient(circle at top left, rgba(255,64,129,0.22), rgba(0,229,255,0.16));
+      border: 1px dashed rgba(255, 64, 129, 0.8);
+      color: #f9f7ff;
+    }
+
+    .file-input-wrapper input {
+      margin-top: 6px;
+      color: #f9f7ff;
+    }
+
+    .file-input-wrapper input::file-selector-button {
+      background: rgba(10,10,20,0.9);
+      border-radius: 999px;
+      border: 1px solid rgba(255,64,129,0.8);
+      padding: 4px 10px;
+      color: #f9f7ff;
+      cursor: pointer;
+    }
+
+    .form-helper {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .contact-details {
+      font-size: 0.85rem;
+      color: #e1e3ff;
+    }
+
+    .contact-details h4 {
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+    }
+
+    .contact-item {
+      margin-bottom: 8px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .social-pill {
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px dashed var(--border);
+      background: linear-gradient(90deg, rgba(255,180,0,0.2), rgba(0,229,255,0.2));
+      color: #050609;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 18px 0 26px;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(44,47,70,0.9);
+      padding-top: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      text-decoration: underline dotted;
+      text-underline-offset: 3px;
+      color: #c5c8ff;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .vaastu-grid,
+      .process-wrapper,
+      .booking-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 26px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      #vaastu,
+      #booking {
+        padding: 22px 16px;
+        border-radius: 18px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-symbol">R</div>
+        <div>
+          <div class="brand-text-main">Resoment Designs &amp; Solutions</div>
+          <div class="brand-text-sub">Vaastu-led Interiors · Custom Furniture</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#vaastu">Vaastu Tips</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book Online</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+        Book a Vaastu Consult
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Bright, balanced &amp; Vaastu-aligned
+        </div>
+        <h1>
+          Colourful interiors <span class="hero-highlight">that follow Vaastu</span>
+          and celebrate your lifestyle.
+        </h1>
+        <p class="hero-subtitle">
+          Resoment Designs &amp; Solutions blends <strong>Vaastu Shastra</strong> with
+          bold yet tasteful colours, custom furniture and practical layouts – so your
+          home feels vibrant, balanced and uniquely you.
+        </p>
+
+        <div class="hero-tags">
+          <div class="tag icon">🛋 Furniture Design</div>
+          <div class="tag icon">🏠 Interior Design</div>
+          <div class="tag icon">🎨 Colourful &amp; Earthy</div>
+          <div class="tag icon">🧭 Vaastu Planning</div>
+          <div class="tag icon">📐 Custom Storage</div>
+        </div>
+
+        <div class="hero-cta-row">
+          <button class="btn-primary" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            Request a Design Discovery Call
+          </button>
+          <button class="btn-ghost" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">
+            <span>↳</span> View sample work
+          </button>
+        </div>
+        <p class="hero-note">
+          We combine Vaastu principles with bright palettes – never loud for the sake of it,
+          always intentional for your energy and everyday life.
+        </p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card hover-pop">
+          <div class="hero-card-tag">Signature Living Room Concept</div>
+          <div class="hero-room">
+            <div class="hero-room-main">
+              A sunlit, colourful living room with warm orange, teal accents and gentle pinks –
+              furniture placed to welcome energy, conversations and comfort.
+            </div>
+            <div class="hero-room-tags">
+              <span class="tag">NE entry · SE kitchen balance</span>
+              <span class="tag">Bright yet soothing palette</span>
+              <span class="tag">Optimised seating flow</span>
+            </div>
+          </div>
+          <div class="hero-mini-badges">
+            <div class="mini-badge">
+              <strong>Vaastu + Lifestyle</strong>
+              <span>Layouts for the way you actually live, host, work and relax.</span>
+            </div>
+            <div class="mini-badge">
+              <strong>Custom Furniture</strong>
+              <span>Size, storage and style tailored to your space.</span>
+            </div>
+          </div>
+          <div class="hero-orbit"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VAASTU PRINCIPLES / TIPS -->
+  <section id="vaastu" class="container hover-pop">
+    <div class="vaastu-grid">
+      <div>
+        <div class="vaastu-pill">Incorporating Vaastu Principles</div>
+        <h2 class="vaastu-title">Tips for Interior Design Success</h2>
+        <p class="vaastu-body">
+          Vaastu Shastra is an ancient Indian science focused on aligning your living space
+          with natural energies. When used thoughtfully, it can support <strong>positivity, health and prosperity</strong>
+          while keeping your home stylish and vibrant.
+        </p>
+        <p class="vaastu-body">
+          Our approach is simple: we keep the <strong>essence of Vaastu</strong>, but translate it
+          into modern, colourful, comfortable interiors that feel like <em>you</em> – not a rulebook.
+        </p>
+        <div class="vaastu-keywords">
+          Focus areas: <strong>Furniture Design · Interior Design · Custom Furniture · Earthy &amp; Bright · Living Room</strong>
+        </div>
+      </div>
+
+      <div>
+        <div class="tips-grid">
+          <div class="tip-card hover-pop">
+            <div class="tip-icon">🛋</div>
+            <div class="tip-title">Furniture Flow</div>
+            <p>
+              Arrange seating, beds and workstations to keep pathways open and energy flowing
+              smoothly. We orient key pieces in Vaastu-friendly directions <em>without</em> making the room awkward.
+            </p>
+            <div class="tip-tagline">Comfortable to use, easy to move through.</div>
+          </div>
+
+          <div class="tip-card hover-pop">
+            <div class="tip-icon">🎨</div>
+            <div class="tip-title">Bright Colour Stories</div>
+            <p>
+              Blues &amp; greens for calm, yellow &amp; orange for optimism, pinks for warmth –
+              we combine these in <strong>balanced, non-flashy ways</strong> so your rooms feel alive yet soothing.
+            </p>
+            <div class="tip-tagline">Colourful, not chaotic.</div>
+          </div>
+
+          <div class="tip-card hover-pop">
+            <div class="tip-icon">🧺</div>
+            <div class="tip-title">Decluttering &amp; Storage</div>
+            <p>
+              Clutter blocks energy. We design smart storage inside TV units, beds and partitions,
+              so surfaces stay clean and your mind feels clearer.
+            </p>
+            <div class="tip-tagline">Aesthetic + practical minimalism.</div>
+          </div>
+
+          <div class="tip-card hover-pop">
+            <div class="tip-icon">🌿</div>
+            <div class="tip-title">Natural Elements</div>
+            <p>
+              Plants, sunlight, soft water-inspired décor and natural materials (wood, cane, stone)
+              are placed mindfully to bring calm, balance and prosperity.
+            </p>
+            <div class="tip-tagline">Nature woven into your rooms.</div>
+          </div>
+
+          <div class="tip-card hover-pop">
+            <div class="tip-icon">✨</div>
+            <div class="tip-title">Personalised Vaastu</div>
+            <p>
+              Your lifestyle decides the final design. We adapt Vaastu to how you host, work, relax,
+              and use each room – including custom furniture made for your routines.
+            </p>
+            <div class="tip-tagline">Guided by Vaastu, designed for you.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Services we offer</h2>
+          <p class="section-tagline">
+            End-to-end interior solutions with a Vaastu-sensitive, colourful approach.
+          </p>
+        </div>
+        <div class="section-chip">Concept to completion</div>
+      </div>
+
+      <div class="services-grid">
+        <div class="card hover-pop">
+          <div class="card-header">
+            <div class="card-title">Full Home Interior Design</div>
+            <div class="card-chip">Popular</div>
+          </div>
+          <div class="card-body">
+            Ideal if you’re moving into a new home or doing a complete makeover.
+          </div>
+          <ul class="card-list">
+            <li>Vaastu-led space planning for all rooms</li>
+            <li>Bright but balanced colour &amp; material palette</li>
+            <li>Concept boards, moodboards &amp; 3D views</li>
+            <li>Custom furniture &amp; storage solutions</li>
+          </ul>
+        </div>
+
+        <div class="card hover-pop">
+          <div class="card-header">
+            <div class="card-title">Living Room Reimagined</div>
+            <div class="card-chip">Colourful focus</div>
+          </div>
+          <div class="card-body">
+            Transform your living room into a warm, welcoming, energy-balanced space.
+          </div>
+          <ul class="card-list">
+            <li>Seating &amp; TV unit layout optimisation</li>
+            <li>Statement walls, rugs &amp; art curation</li>
+            <li>Layered lighting – ambient, accent &amp; task</li>
+            <li>Subtle Vaastu adjustments without major demolition</li>
+          </ul>
+        </div>
+
+        <div class="card hover-pop">
+          <div class="card-header">
+            <div class="card-title">Custom Furniture Design</div>
+            <div class="card-chip">Made-to-measure</div>
+          </div>
+          <div class="card-body">
+            Custom-built furniture that fits your space perfectly – functionally and visually.
+          </div>
+          <ul class="card-list">
+            <li>Sofas, TV units, beds, wardrobes</li>
+            <li>Vaastu-aligned work desks &amp; study units</li>
+            <li>Colour &amp; material combinations that pop</li>
+            <li>Ergonomic sizes &amp; hidden storage</li>
+          </ul>
+        </div>
+
+        <div class="card hover-pop">
+          <div class="card-header">
+            <div class="card-title">Online Vaastu &amp; Design Consult</div>
+            <div class="card-chip">Remote</div>
+          </div>
+          <div class="card-body">
+            Perfect if you want guidance but already have vendors or are in another city.
+          </div>
+          <ul class="card-list">
+            <li>Video consultation on layouts &amp; furniture</li>
+            <li>Colour, lighting &amp; room usage suggestions</li>
+            <li>Follow-up notes with clear action points</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">How we work with you</h2>
+          <p class="section-tagline">
+            A clear 4-step journey – from understanding you to bringing your space to life.
+          </p>
+        </div>
+        <div class="section-chip">Transparent &amp; collaborative</div>
+      </div>
+
+      <div class="process-wrapper">
+        <div>
+          <div class="timeline">
+            <div class="step hover-pop">
+              <div class="step-number-badge">1</div>
+              <div class="step-label">Discover</div>
+              <strong>Discovery &amp; Vaastu review</strong>
+              We begin with a conversation about how you live, host, work and relax.
+              We review your floor plan and key directions (entry, kitchen, bedroom, etc.)
+              to understand the Vaastu picture.
+            </div>
+
+            <div class="step hover-pop">
+              <div class="step-number-badge">2</div>
+              <div class="step-label">Visualise</div>
+              <strong>Concepts, colours &amp; layouts</strong>
+              We share moodboards, bright yet balanced colour stories, and 1–2 layout
+              options so you can visualise how furniture, colours and Vaastu work together.
+            </div>
+
+            <div class="step hover-pop">
+              <div class="step-number-badge">3</div>
+              <div class="step-label">Detail</div>
+              <strong>Furniture &amp; design detailing</strong>
+              Once a direction is locked, we detail furniture, storage, finishes and
+              lighting – customised to your lifestyle and budget.
+            </div>
+
+            <div class="step hover-pop">
+              <div class="step-number-badge">4</div>
+              <div class="step-label">Execute</div>
+              <strong>Execution support &amp; check-ins</strong>
+              We either coordinate with your contractors or give detailed drawings and
+              guidelines. We stay available for design clarifications during execution.
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="rating-badge">
+            <span>★ ★ ★ ★ ★</span> Clients call our spaces “peaceful yet colourful”
+          </div>
+          <p class="testimonial-quote">
+            “We wanted a Vaastu-compliant, colourful home that still felt sophisticated.
+            Resoment gave us a living room that is bright, balanced and very ‘us’. Friends
+            keep asking who designed it!”
+          </p>
+          <div class="testimonial-author">— Sample Client, 3BHK Living Room</div>
+          <div class="testimonial-meta">Living + dining redesign · Custom furniture · Colour planning</div>
+
+          <div class="stats-row">
+            <div class="stat-pill">
+              <strong>30+ spaces</strong>
+              Living rooms, bedrooms, studies &amp; balconies designed.
+            </div>
+            <div class="stat-pill">
+              <strong>Pan-India</strong>
+              Online consults for homes across multiple cities.
+            </div>
+          </div>
+
+          <div class="small-note">
+            Curious what we’d do with your home?
+            <a href="#booking">Book a discovery call →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Portfolio snapshots</h2>
+          <p class="section-tagline">
+            Upload your own project photos &amp; reels, plus see example concepts below.
+          </p>
+        </div>
+        <div class="section-chip">Photos · Reels · Concept art</div>
+      </div>
+
+      <div class="portfolio-upload hover-pop">
+        <label for="portfolio-upload-input">
+          📁 Upload your project photos / videos (for your own use on this page)
+        </label>
+        <input
+          type="file"
+          id="portfolio-upload-input"
+          multiple
+          accept="image/*,video/*"
+        />
+        <div class="form-helper">
+          These files stay in your browser only. Replace this section with your own CMS or hosting later if needed.
+        </div>
+        <div id="portfolio-upload-preview"></div>
+      </div>
+
+      <div class="portfolio-filters">
+        <span class="filter-pill active">All</span>
+        <span class="filter-pill">Living Rooms</span>
+        <span class="filter-pill">Bedrooms</span>
+        <span class="filter-pill">Custom Furniture</span>
+        <span class="filter-pill">Online Consults</span>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-card hover-pop">
+          <div class="portfolio-image">
+            NE-facing living room with bold rug, teal cushions and warm lighting aligned
+            to Vaastu flow.
+          </div>
+          <div class="portfolio-content">
+            <h4>Earthy &amp; Bright Living</h4>
+            <p>Custom TV unit, colourful décor and hidden storage behind fluted panels.</p>
+            <div class="portfolio-meta">Living room · Vaastu-aligned layout · Custom furniture</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card hover-pop">
+          <div class="portfolio-image">
+            Calm bedroom with sage green, blush accents and clutter-free side tables
+            for restful energy.
+          </div>
+          <div class="portfolio-content">
+            <h4>North-East Calm Bedroom</h4>
+            <p>Soft greens, layered lighting and minimal décor designed for deep rest.</p>
+            <div class="portfolio-meta">Bedroom · Colour therapy · Storage wall</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card hover-pop">
+          <div class="portfolio-image">
+            Custom L-shaped sofa and centre table crafted to optimise conversations
+            and smooth circulation.
+          </div>
+          <div class="portfolio-content">
+            <h4>Custom Living Furniture Set</h4>
+            <p>Sofa, TV unit and nesting tables sized to room proportions.</p>
+            <div class="portfolio-meta">Furniture Design · Modular elements</div>
+          </div>
+        </div>
+
+        <div class="portfolio-card hover-pop">
+          <div class="portfolio-image">
+            Online layout consult transforming an existing home with minimal but powerful tweaks.
+          </div>
+          <div class="portfolio-content">
+            <h4>Remote Vaastu &amp; Layout Fix</h4>
+            <p>Re-oriented bed, declutter plan and colour tweaks for harmony.</p>
+            <div class="portfolio-meta">Online consult · Actionable PDF</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Pricing guide</h2>
+          <p class="section-tagline">
+            Transparent, project-based pricing. Final quotes depend on scope &amp; city.
+          </p>
+        </div>
+        <div class="section-chip">Custom quotes on request</div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card hover-pop">
+          <div class="pricing-title">Online Vaastu &amp; Design Consultation</div>
+          <div class="pricing-price">₹X,XXX / session</div>
+          <div class="pricing-note">60–75 min video call · Follow-up mail</div>
+          <ul class="pricing-list">
+            <li>Layout review for 1–2 rooms</li>
+            <li>Colour &amp; furniture placement suggestions</li>
+            <li>Simple, actionable post-call notes</li>
+          </ul>
+          <button class="btn-ghost" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            Book a consult →
+          </button>
+        </div>
+
+        <div class="pricing-card hover-pop">
+          <div class="pricing-badge">Recommended</div>
+          <div class="pricing-title">Living Room Design Package</div>
+          <div class="pricing-price">Starts at ₹XX,XXX</div>
+          <div class="pricing-note">Design fee · Execution cost separate</div>
+          <ul class="pricing-list">
+            <li>Concept, layout &amp; 3D views</li>
+            <li>Furniture &amp; décor recommendations</li>
+            <li>Execution drawings for your contractor</li>
+          </ul>
+          <button class="btn-ghost" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            Start with a discovery call →
+          </button>
+        </div>
+
+        <div class="pricing-card hover-pop">
+          <div class="pricing-title">Full Home Design (2/3 BHK)</div>
+          <div class="pricing-price">Custom quotation</div>
+          <div class="pricing-note">Based on size, scope &amp; location</div>
+          <ul class="pricing-list">
+            <li>End-to-end design for all rooms</li>
+            <li>Vaastu-sensitive planning throughout</li>
+            <li>Support during execution phase</li>
+          </ul>
+          <button class="btn-ghost" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            Share your floor plan →
+          </button>
+        </div>
+      </div>
+      <p class="small-note">
+        Note: The above values are placeholders. We’ll share an exact quote after understanding your
+        space, scope and expectations.
+      </p>
+    </div>
+  </section>
+
+  <!-- BOOKING & CONTACT -->
+  <section id="contact">
+    <div class="container" id="booking">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Book a discovery call</h2>
+          <p class="section-tagline">
+            Share a few details and we’ll get back with available slots &amp; next steps.
+          </p>
+        </div>
+        <div class="section-chip">No-obligation first call</div>
+      </div>
+
+      <div class="booking-grid">
+        <div>
+          <form onsubmit="event.preventDefault(); alert('Thank you! This is a demo form – connect it to your email/WhatsApp tool to make it live.');">
+            <div class="form-row">
+              <div>
+                <label for="name">Full Name*</label>
+                <input type="text" id="name" placeholder="Enter your name" required />
+              </div>
+              <div>
+                <label for="city">City</label>
+                <input type="text" id="city" placeholder="e.g. Mumbai, Pune" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="email">Email*</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+              </div>
+              <div>
+                <label for="phone">Phone / WhatsApp*</label>
+                <input type="tel" id="phone" placeholder="+91-XXXXXXXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="service">Interested in*</label>
+                <select id="service" required>
+                  <option value="">Select a service</option>
+                  <option>Online Vaastu &amp; Design Consult</option>
+                  <option>Living Room Design Package</option>
+                  <option>Full Home Design (2/3 BHK)</option>
+                  <option>Custom Furniture Design</option>
+                  <option>Other / Not sure yet</option>
+                </select>
+              </div>
+              <div>
+                <label for="timeline">Expected timeline</label>
+                <select id="timeline">
+                  <option>Just exploring ideas</option>
+                  <option>0–3 months</option>
+                  <option>3–6 months</option>
+                  <option>6+ months</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message">Tell us about your space</label>
+              <textarea id="message" placeholder="Flat size, which rooms, current issues, any Vaastu concerns or lifestyle needs..."></textarea>
+            </div>
+
+            <div class="file-input-wrapper">
+              <label for="contact-files">
+                📎 Optional: Attach floor plan / reference photos (placeholder)
+              </label>
+              <input
+                type="file"
+                id="contact-files"
+                multiple
+                accept="image/*,application/pdf"
+              />
+              <div class="form-helper">
+                This is a placeholder file upload. In a live site, connect this to your email or backend
+                to receive attachments.
+              </div>
+            </div>
+
+            <p class="form-helper">
+              The more details you share, the more tailored your first call and quote will be.
+            </p>
+
+            <button class="btn-primary" type="submit">
+              Submit enquiry
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-details">
+          <h4>Contact details</h4>
+          <div class="contact-item">
+            <strong>Email</strong>
+            <span>youremail@resomentdesigns.com</span>
+          </div>
+          <div class="contact-item">
+            <strong>Phone / WhatsApp</strong>
+            <span>+91-XXXXXXXXXX</span>
+          </div>
+          <div class="contact-item">
+            <strong>Service locations</strong>
+            <span>Online across India · On-ground support based on city &amp; availability.</span>
+          </div>
+
+          <h4 style="margin-top:12px;">Follow &amp; explore</h4>
+          <div class="social-row">
+            <span class="social-pill">Instagram – @resoment.designs</span>
+            <span class="social-pill">Pinterest – Moodboards &amp; palettes</span>
+            <span class="social-pill">Behance / Portfolio</span>
+          </div>
+
+          <p class="small-note" style="margin-top:14px;">
+            Need a shareable one-page PDF? This website content can be adapted into a colourful brochure
+            for clients and builders.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-row">
+      <div>© <span id="year"></span> Resoment Designs &amp; Solutions. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#vaastu">Vaastu Approach</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book Online</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Portfolio upload preview – images & videos
+    const uploadInput = document.getElementById('portfolio-upload-input');
+    const previewContainer = document.getElementById('portfolio-upload-preview');
+
+    if (uploadInput && previewContainer) {
+      uploadInput.addEventListener('change', function () {
+        previewContainer.innerHTML = '';
+        const files = Array.from(this.files || []);
+
+        files.forEach(file => {
+          const item = document.createElement('div');
+          item.className = 'preview-item hover-pop';
+
+          const label = document.createElement('div');
+          label.textContent = file.name;
+
+          if (file.type.startsWith('image/')) {
+            const img = document.createElement('img');
+            img.alt = file.name;
+            img.src = URL.createObjectURL(file);
+            item.appendChild(img);
+          } else if (file.type.startsWith('video/')) {
+            const video = document.createElement('video');
+            video.controls = true;
+            video.src = URL.createObjectURL(file);
+            item.appendChild(video);
+          }
+
+          item.appendChild(label);
+          previewContainer.appendChild(item);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
